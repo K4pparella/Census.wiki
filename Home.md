@@ -15,3 +15,6 @@ Census's config will look like this:
   "IsEnabled": true //Check if census is enabled
 }
 ```
+
+# Plugin Configs
+We do not know how the plugin developer will write his own config. So if you want to know something about it ask them ¯\_(ツ)_/¯
